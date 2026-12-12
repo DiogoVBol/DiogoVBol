@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-labelledby="heroLightTitle heroLightDesc">
+  <title id="heroLightTitle">Diogo Vieri Bolzan — Neuromancer Cyber-Lab Header (Light)</title>
+  <desc id="heroLightDesc">Animated Light-Mode Neuromancer Cyber-Lab HUD header for Diogo Vieri Bolzan: Fraud Defense, Statistics, Data Science, and Risk Analytics.</desc>
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateY(-20px); opacity: 0; }
+        15% { opacity: 0.7; }
+        85% { opacity: 0.7; }
+        100% { transform: translateY(250px); opacity: 0; }
+      }
+      @keyframes hexRotate {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes hexRotateRev {
+        0% { transform: rotate(360deg); }
+        100% { transform: rotate(0deg); }
+      }
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      .pulse-fast { animation: pulse 2.2s ease-in-out infinite; }
+      .pulse-slow { animation: pulse 3.8s ease-in-out infinite; }
+      .scanline-sweep { animation: scanSweep 6.5s linear infinite; }
+      .hex-spin { transform-origin: 762px 128px; animation: hexRotate 42s linear infinite; }
+      .hex-spin-rev { transform-origin: 762px 128px; animation: hexRotateRev 28s linear infinite; }
+    </style>
+
+    <clipPath id="frameClipLight">
+      <rect x="2" y="2" width="896" height="256" rx="10" ry="10"/>
+    </clipPath>
+
+    <linearGradient id="bgGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+
+    <linearGradient id="neonBarLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="65%" stop-color="#0891B2" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+
+    <linearGradient id="curveGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="62%" stop-color="#0891B2"/>
+      <stop offset="76%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+
+    <linearGradient id="anomalyFillLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <linearGradient id="cyanFillLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="scanGradLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0891B2" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="coreGlowLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="crtLinesLight" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#0891B2" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Frame -->
+  <rect x="2" y="2" width="896" height="256" rx="10" ry="10" fill="url(#bgGradLight)" stroke="#0891B2" stroke-opacity="0.38" stroke-width="1.2"/>
+
+  <!-- Clipped Interior Layer -->
+  <g clip-path="url(#frameClipLight)">
+    <!-- Subtle Blueprint Perspective Grid (Bottom Horizon) -->
+    <g stroke="#0891B2" stroke-opacity="0.1" stroke-width="0.8">
+      <line x1="0" y1="196" x2="900" y2="196"/>
+      <line x1="0" y1="210" x2="900" y2="210"/>
+      <line x1="0" y1="227" x2="900" y2="227"/>
+      <line x1="0" y1="246" x2="900" y2="246"/>
+      <line x1="450" y1="196" x2="450" y2="258"/>
+      <line x1="370" y1="196" x2="270" y2="258"/>
+      <line x1="290" y1="196" x2="90" y2="258"/>
+      <line x1="210" y1="196" x2="-90" y2="258"/>
+      <line x1="530" y1="196" x2="630" y2="258"/>
+      <line x1="610" y1="196" x2="810" y2="258"/>
+      <line x1="690" y1="196" x2="990" y2="258"/>
+    </g>
+
+    <!-- Ambient Core Glow on Right Motif -->
+    <circle cx="762" cy="128" r="125" fill="url(#coreGlowLight)"/>
+
+    <!-- Blueprint Scanline Texture -->
+    <rect x="2" y="2" width="896" height="256" fill="url(#crtLinesLight)"/>
+
+    <!-- Animated Radar Scan Sweep -->
+    <rect class="scanline-sweep" x="2" y="0" width="896" height="22" fill="url(#scanGradLight)"/>
+  </g>
+
+  <!-- Corner HUD Brackets -->
+  <g fill="none" stroke-width="2">
+    <path d="M 14 28 L 14 14 L 38 14" stroke="#0891B2"/>
+    <path d="M 862 14 L 886 14 L 886 28" stroke="#0891B2"/>
+    <path d="M 14 232 L 14 246 L 38 246" stroke="#E11D48"/>
+    <path d="M 862 246 L 886 246 L 886 232" stroke="#E11D48"/>
+  </g>
+
+  <!-- Top HUD Status Bar -->
+  <text x="28" y="34" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="#0E7490">[ SYS.ID // DIOGO.VBOL ]</text>
+  <line x1="226" y1="30" x2="646" y2="30" stroke="#0891B2" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 5"/>
+  <circle cx="662" cy="30" r="3.5" fill="#059669" class="pulse-fast"/>
+  <text x="673" y="34" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#0F172A">NEURAL_LINK :: <tspan fill="#059669">ONLINE</tspan> <tspan fill="#64748B">| POA-BR</tspan></text>
+
+  <!-- Left/Center Hero Typography -->
+  <g>
+    <!-- Subtle Chromatic Echo -->
+    <text x="30.5" y="106" class="mono" font-size="35" font-weight="800" letter-spacing="2.5" fill="#E11D48" fill-opacity="0.2">DIOGO VIERI BOLZAN</text>
+    <text x="33.5" y="106" class="mono" font-size="35" font-weight="800" letter-spacing="2.5" fill="#06B6D4" fill-opacity="0.26">DIOGO VIERI BOLZAN</text>
+    <!-- Main Crisp Title -->
+    <text x="32" y="106" class="mono" font-size="35" font-weight="800" letter-spacing="2.5" fill="#0F172A">DIOGO VIERI BOLZAN</text>
+
+    <!-- Neon Gradient Rule -->
+    <rect x="32" y="121" width="570" height="2.2" rx="1" fill="url(#neonBarLight)"/>
+
+    <!-- Primary Tagline -->
+    <text x="32" y="148" class="mono" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="#0E7490">&gt; FRAUD DEFENSE · STATISTICS · DATA SCIENCE · RISK ANALYTICS</text>
+    <rect class="cursor" x="491" y="136.5" width="7.5" height="13" fill="#0891B2"/>
+
+    <!-- Secondary Role Line -->
+    <text x="32" y="176" class="mono" font-size="10.5" letter-spacing="0.4" fill="#475569">ANALISTA DE DADOS &amp; PREVENÇÃO A FRAUDES @ <tspan fill="#0F172A" font-weight="700">REALIZE (RENNER)</tspan>  //  ESTATÍSTICA @ <tspan fill="#0F172A" font-weight="700">UFRGS</tspan></text>
+  </g>
+
+  <!-- Right-Side Visual Centerpiece: ICE Hexagon + Bayesian Posterior / Anomaly Tail -->
+  <g>
+    <!-- Outer Rotating Hexagonal Radar -->
+    <g class="hex-spin" fill="none" stroke="#0891B2">
+      <polygon points="762,54 826,91 826,165 762,202 698,165 698,91" stroke-opacity="0.28" stroke-width="1"/>
+      <polygon points="762,64 817,96 817,160 762,192 707,160 707,96" stroke-opacity="0.18" stroke-width="0.9" stroke-dasharray="6 4"/>
+    </g>
+
+    <!-- Inner Counter-Rotating Hex -->
+    <g class="hex-spin-rev" fill="none" stroke="#E11D48">
+      <polygon points="762,78 805,103 805,153 762,178 719,153 719,103" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 5"/>
+    </g>
+
+    <!-- Crosshair Axes -->
+    <line x1="676" y1="168" x2="852" y2="168" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="762" y1="50" x2="762" y2="196" stroke="#0891B2" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="2 4"/>
+
+    <!-- Bayesian Posterior Density Curve -->
+    <path d="M 682 168 C 708 168, 728 84, 762 84 C 796 84, 804 168, 846 168 Z" fill="url(#cyanFillLight)"/>
+    <path d="M 798 135 C 810 155, 822 168, 846 168 L 798 168 Z" fill="url(#anomalyFillLight)"/>
+    <line x1="798" y1="110" x2="798" y2="173" stroke="#E11D48" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <path d="M 682 168 C 708 168, 728 84, 762 84 C 796 84, 804 168, 846 168" fill="none" stroke="url(#curveGradLight)" stroke-width="2.4"/>
+
+    <!-- Neural Constellation Edges -->
+    <g stroke="#0891B2" stroke-opacity="0.45" stroke-width="1">
+      <line x1="712" y1="100" x2="762" y2="84"/>
+      <line x1="762" y1="84" x2="812" y2="100"/>
+      <line x1="712" y1="100" x2="736" y2="136"/>
+      <line x1="762" y1="84" x2="736" y2="136"/>
+      <line x1="762" y1="84" x2="798" y2="135"/>
+      <line x1="736" y1="136" x2="798" y2="135"/>
+      <line x1="812" y1="100" x2="798" y2="135" stroke="#E11D48" stroke-opacity="0.5"/>
+    </g>
+
+    <!-- Neural Constellation Nodes -->
+    <circle cx="712" cy="100" r="3" fill="#0891B2" class="pulse-slow"/>
+    <circle cx="762" cy="84" r="3.8" fill="#FFFFFF" stroke="#0891B2" stroke-width="1.8" class="pulse-fast"/>
+    <circle cx="812" cy="100" r="3" fill="#0891B2" class="pulse-slow"/>
+    <circle cx="736" cy="136" r="2.8" fill="#059669" class="pulse-fast"/>
+    <circle cx="798" cy="135" r="3.6" fill="#E11D48" stroke="#FFFFFF" stroke-width="1.2" class="pulse-fast"/>
+
+    <!-- Micro Telemetry Tag under Motif -->
+    <text x="762" y="196" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#475569">P(θ|D) · ANOMALY_CUTOFF</text>
+  </g>
+
+  <!-- Bottom HUD Divider & Telemetry -->
+  <line x1="28" y1="214" x2="872" y2="214" stroke="#0891B2" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="28" y="235" class="mono" font-size="10" font-weight="600" letter-spacing="1" fill="#64748B">DECK: <tspan fill="#0E7490">CYBERSPACE v2.6</tspan></text>
+  <text x="872" y="235" text-anchor="end" class="mono" font-size="10" font-weight="600" letter-spacing="1" fill="#64748B">CORE: <tspan fill="#0F172A">PYTHON // R // SQL // PYSPARK</tspan></text>
+</svg>

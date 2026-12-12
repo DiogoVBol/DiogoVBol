@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="100%" role="img" aria-labelledby="footLightTitle footLightDesc">
+  <title id="footLightTitle">Neuromancer Footer — End of Transmission (Light)</title>
+  <desc id="footLightDesc">Light-mode Neuromancer Cyber-Lab HUD footer quoting William Gibson's Neuromancer.</desc>
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 1; }
+      }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+    <linearGradient id="footBgLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="topGlowLight" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="880" y2="0">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0891B2" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="92" rx="8" ry="8" fill="url(#footBgLight)" stroke="#0891B2" stroke-opacity="0.28" stroke-width="1.1"/>
+  <rect x="20" y="1.5" width="860" height="1.5" fill="url(#topGlowLight)"/>
+
+  <!-- Subtle Bottom Horizon Lines -->
+  <g stroke="#0891B2" stroke-opacity="0.1" stroke-width="0.8">
+    <line x1="2" y1="74" x2="898" y2="74"/>
+    <line x1="2" y1="84" x2="898" y2="84"/>
+  </g>
+
+  <!-- Corner Accents -->
+  <path d="M 14 22 L 14 12 L 28 12" fill="none" stroke="#0891B2" stroke-width="1.6"/>
+  <path d="M 872 12 L 886 12 L 886 22" fill="none" stroke="#E11D48" stroke-width="1.6"/>
+  <path d="M 14 74 L 14 84 L 28 84" fill="none" stroke="#E11D48" stroke-width="1.6"/>
+  <path d="M 872 84 L 886 84 L 886 74" fill="none" stroke="#0891B2" stroke-width="1.6"/>
+
+  <!-- Epigraph -->
+  <text x="450" y="38" text-anchor="middle" class="mono" font-size="11.5" font-style="italic" font-weight="600" letter-spacing="0.5" fill="#0E7490">
+    // "THE SKY ABOVE THE PORT WAS THE COLOR OF TELEVISION, TUNED TO A DEAD CHANNEL."
+  </text>
+
+  <!-- Status Readout -->
+  <circle cx="176" cy="61" r="3.2" fill="#059669" class="pulse"/>
+  <text x="187" y="65" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#475569">
+    <tspan fill="#059669">SIGNAL LOCKED</tspan>  ·  DIOGO VIERI BOLZAN  ·  PORTO ALEGRE, RS  ·  <tspan fill="#E11D48">END OF TRANSMISSION</tspan>
+  </text>
+</svg>
