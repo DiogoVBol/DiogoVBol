@@ -77,7 +77,7 @@
   </picture>
 </p>
 
-### `// DEPLOYED SYSTEMS`
+### `// DEPLOYED`
 
 <table width="100%">
   <tr>
