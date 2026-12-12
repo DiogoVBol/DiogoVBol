@@ -31,29 +31,15 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4><code>[01] MULTI-AGENT AI &amp; LLMs</code></h4>
-      <p>
-        Arquiteturas hierárquicas multiagentes no Databricks (<code>Genie Agents</code>, <code>Mosaic AI</code>, <code>MLflow</code>) integrando LLMs para descoberta de padrões e automação de decisão em produção.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><code>[02] FRAUD DEFENSE &amp; ANOMALIES</code></h4>
+      <h4><code>[01] FRAUD DEFENSE &amp; ANOMALIES</code></h4>
       <p>
         Engenharia de regras antifraude multivariáveis, biometria, 3DS, detecção de anomalias em larga escala (<code>SQL</code>, <code>PySpark</code>) e alertas automatizados em tempo real.
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h4><code>[03] STATISTICS &amp; BAYESIAN MODELING</code></h4>
+      <h4><code>[02] STATISTICS &amp; BAYESIAN MODELING</code></h4>
       <p>
         Inferência Bayesiana, Simulação de Monte Carlo, Séries Temporais, Modelagem de Regressão e Processos Estocásticos aplicados a risco e incerteza (<strong>UFRGS</strong>).
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><code>[04] QUANT SYSTEMS &amp; DATA APPS</code></h4>
-      <p>
-        Dashboards analíticos interativos e de alta densidade (<code>FastAPI</code>, <code>DuckDB</code>, <code>Apache ECharts</code>, <code>Plotly</code>, <code>Shiny</code>) para microestrutura cripto e gestão de portfólio.
       </p>
     </td>
   </tr>

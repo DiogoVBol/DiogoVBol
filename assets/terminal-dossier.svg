@@ -46,14 +46,14 @@
   <text x="42" y="150" class="mono" font-size="12" fill="#00F0FF">"academia"</text>
   <text x="132" y="150" class="mono" font-size="12" fill="#8B9BB4">: <tspan fill="#E6F1FF">"Bacharelado em Estatística @ UFRGS (2023 – 2027)"</tspan>,</text>
 
-  <text x="42" y="172" class="mono" font-size="12" fill="#00F0FF">"ai_stack"</text>
-  <text x="132" y="172" class="mono" font-size="12" fill="#8B9BB4">: [<tspan fill="#FF2A85">"Multi-Agent Systems"</tspan>, <tspan fill="#E6F1FF">"Databricks Genie &amp; Mosaic AI"</tspan>, <tspan fill="#E6F1FF">"LLMs"</tspan>, <tspan fill="#E6F1FF">"MLflow"</tspan>],</text>
+  <text x="42" y="172" class="mono" font-size="12" fill="#00F0FF">"fraud_ops"</text>
+  <text x="132" y="172" class="mono" font-size="12" fill="#8B9BB4">: [<tspan fill="#FF2A85">"Rule Engines"</tspan>, <tspan fill="#E6F1FF">"Anomaly Detection"</tspan>, <tspan fill="#E6F1FF">"Biometrics &amp; 3DS"</tspan>, <tspan fill="#E6F1FF">"Real-Time Alerts"</tspan>],</text>
 
-  <text x="42" y="194" class="mono" font-size="12" fill="#00F0FF">"quant_lab"</text>
-  <text x="132" y="194" class="mono" font-size="12" fill="#8B9BB4">: [<tspan fill="#00FF9D">"Bayesian Inference"</tspan>, <tspan fill="#E6F1FF">"Monte Carlo"</tspan>, <tspan fill="#E6F1FF">"Anomaly Detection"</tspan>, <tspan fill="#E6F1FF">"Crypto Microstructure"</tspan>],</text>
+  <text x="42" y="194" class="mono" font-size="12" fill="#00F0FF">"statistics"</text>
+  <text x="132" y="194" class="mono" font-size="12" fill="#8B9BB4">: [<tspan fill="#00FF9D">"Bayesian Inference"</tspan>, <tspan fill="#E6F1FF">"Monte Carlo"</tspan>, <tspan fill="#E6F1FF">"Time Series"</tspan>, <tspan fill="#E6F1FF">"Stochastic Modeling"</tspan>],</text>
 
   <text x="42" y="216" class="mono" font-size="12" fill="#00F0FF">"status"</text>
-  <text x="132" y="216" class="mono" font-size="12" fill="#8B9BB4">: <tspan fill="#00FF9D">"ONLINE — Building autonomous agents &amp; probabilistic defense systems"</tspan></text>
+  <text x="132" y="216" class="mono" font-size="12" fill="#8B9BB4">: <tspan fill="#00FF9D">"ONLINE — Building statistical models &amp; fraud defense systems"</tspan></text>
 
   <text x="26" y="236" class="mono" font-size="12" fill="#8B9BB4">}</text>
 
